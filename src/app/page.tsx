@@ -69,22 +69,22 @@ export default function LandingPage() {
       carouselItems={[
         {
           id: "h1",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfkEgED8jVt1HSc5b4JORHLVE9/modern-french-software-development-works-1775404076718-7919f754.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfkEgED8jVt1HSc5b4JORHLVE9/modern-french-software-development-works-1775404076718-7919f754.png?_wi=1",
           imageAlt: "Workspace",
         },
         {
           id: "h2",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfkEgED8jVt1HSc5b4JORHLVE9/abstract-visualization-of-business-proce-1775404076215-a53f399d.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfkEgED8jVt1HSc5b4JORHLVE9/abstract-visualization-of-business-proce-1775404076215-a53f399d.png?_wi=1",
           imageAlt: "Automation",
         },
         {
           id: "h3",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfkEgED8jVt1HSc5b4JORHLVE9/close-up-of-clean-organized-code-on-a-la-1775404076033-fb797db3.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfkEgED8jVt1HSc5b4JORHLVE9/close-up-of-clean-organized-code-on-a-la-1775404076033-fb797db3.png?_wi=1",
           imageAlt: "Coding",
         },
         {
           id: "h4",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfkEgED8jVt1HSc5b4JORHLVE9/team-collaboration-interface-showing-pro-1775404075592-433adc80.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfkEgED8jVt1HSc5b4JORHLVE9/team-collaboration-interface-showing-pro-1775404075592-433adc80.png?_wi=1",
           imageAlt: "UI",
         },
         {
@@ -129,7 +129,7 @@ export default function LandingPage() {
             "Site sur mesure, rapide et sécurisé.",
             "Visibilité maximale pour votre activité.",
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfkEgED8jVt1HSc5b4JORHLVE9/modern-french-software-development-works-1775404076718-7919f754.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfkEgED8jVt1HSc5b4JORHLVE9/modern-french-software-development-works-1775404076718-7919f754.png?_wi=2",
           imageAlt: "Modern French software development workspace in Paris, clean minimalist desk, high-end laptop with c",
         },
         {
@@ -139,7 +139,7 @@ export default function LandingPage() {
             "Outils métiers uniques.",
             "Optimisation de vos flux de travail.",
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfkEgED8jVt1HSc5b4JORHLVE9/abstract-visualization-of-business-proce-1775404076215-a53f399d.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfkEgED8jVt1HSc5b4JORHLVE9/abstract-visualization-of-business-proce-1775404076215-a53f399d.png?_wi=2",
           imageAlt: "Abstract visualization of business process automation, digital flow icons, elegant glassmorphism, so",
         },
         {
@@ -149,7 +149,7 @@ export default function LandingPage() {
             "Automatisation de vos tâches répétitives.",
             "Focus sur votre cœur de métier.",
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfkEgED8jVt1HSc5b4JORHLVE9/close-up-of-clean-organized-code-on-a-la-1775404076033-fb797db3.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfkEgED8jVt1HSc5b4JORHLVE9/close-up-of-clean-organized-code-on-a-la-1775404076033-fb797db3.png?_wi=2",
           imageAlt: "Close-up of clean, organized code on a laptop screen, subtle bokeh, professional web development env",
         },
         {
@@ -159,7 +159,7 @@ export default function LandingPage() {
             "Accompagnement technique continu.",
             "Support réactif pour votre sérénité.",
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfkEgED8jVt1HSc5b4JORHLVE9/team-collaboration-interface-showing-pro-1775404075592-433adc80.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfkEgED8jVt1HSc5b4JORHLVE9/team-collaboration-interface-showing-pro-1775404075592-433adc80.png?_wi=2",
           imageAlt: "Team collaboration interface showing project dashboard, modern software analytics tools, clean UX de",
         },
       ]}
